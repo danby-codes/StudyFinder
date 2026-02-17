@@ -1,5 +1,7 @@
 {
   "expo": {
+    "scheme": "studyfinder",
+    "plugins": ["expo-router"],
     "name": "StudyFinder",
     "slug": "StudyFinder",
     "version": "1.0.0",
